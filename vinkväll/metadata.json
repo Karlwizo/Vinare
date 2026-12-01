@@ -1,0 +1,6 @@
+{
+  "name": "Vinkväll",
+  "description": "En app för vinprovningskvällar där ni kan scrolla bland viner, se etikettbilder, sätta betyg med smakanteckningar, spara favoritlistor och söka priser på Systembolaget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
